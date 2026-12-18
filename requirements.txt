@@ -25,7 +25,7 @@ prompt_toolkit==3.0.51
 psutil==7.0.0
 ptyprocess==0.7.0
 pure_eval==0.2.3
-Pygments==2.19.2
+Pygments==2.21.0
 python-dateutil==2.9.0.post0
 pytz==2025.2
 pyzmq==27.0.0
@@ -33,7 +33,7 @@ scipy==1.16.0
 six==1.17.0
 stack-data==0.6.3
 statsmodels==0.14.5
-tornado==6.5.1
+tornado==6.6.2
 traitlets==5.14.3
 typing_extensions==4.14.1
 tzdata==2025.2
